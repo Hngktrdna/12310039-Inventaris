@@ -1,0 +1,462 @@
+body {
+    font-family: monospace;
+    background: #fff;
+    color: #000;
+    margin: 0;
+}
+
+a {
+    color: #000;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #000;
+    margin: 10px 0;
+}
+
+
+/* Text */
+.hint {
+    font-size: 12px;
+    color: #555;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.success-msg {
+    border: 1px solid #000;
+    padding: 8px;
+    margin-bottom: 12px;
+    background: #f5f5f5;
+}
+
+
+/* table */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #000;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+th {
+    background: #eee;
+}
+
+
+/* form */
+input,
+select,
+textarea {
+    border: 1px solid #000;
+    padding: 4px 6px;
+    font-family: monospace;
+    font-size: 13px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 3px;
+    font-weight: bold;
+}
+
+
+/* button */
+button,
+.btn {
+    font-family: monospace;
+    font-size: 13px;
+    padding: 4px 12px;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    color: #000;
+    display: inline-block;
+}
+
+button:hover,
+.btn:hover {
+    background: #eee;
+}
+
+.btn-small {
+    padding: 2px 8px;
+    font-size: 12px;
+}
+
+
+/* layout */
+.sidebar {
+    width: 180px;
+    min-height: 100vh;
+    border-right: 1px solid #000;
+    float: left;
+    padding: 10px 0;
+}
+
+.main {
+    margin-left: 180px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.topbar {
+    border-bottom: 1px solid #000;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar .user-info {
+    font-size: 13px;
+}
+
+
+/* sidebar */
+.sidebar a {
+    display: block;
+    padding: 6px 14px;
+    text-decoration: none;
+    color: #000;
+    font-size: 13px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #eee;
+}
+
+.sidebar .section-label {
+    padding: 8px 14px 2px;
+    font-size: 11px;
+    font-weight: bold;
+    border-top: 1px solid #ccc;
+    margin-top: 6px;
+}
+
+.sidebar .sub-link {
+    padding-left: 28px;
+}
+
+
+/* card */
+.card {
+    border: 1px solid #000;
+    padding: 14px;
+    margin-bottom: 14px;
+}
+
+.card-title {
+    font-weight: bold;
+    border-bottom: 1px solid #000;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+}
+
+
+/* yang lain */
+.inline {
+    display: inline;
+}
+
+.flex {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* pahination */
+.pagination {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.pagination a,
+.pagination span {
+    margin-right: 4px;
+}
+
+
+/* modal */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 100;
+}
+
+.modal-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-box {
+    background: #fff;
+    border: 2px solid #000;
+    padding: 20px;
+    min-width: 360px;
+    max-width: 500px;
+    width: 90%;
+}
+
+.modal-title {
+    font-weight: bold;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 6px;
+}
+
+
+/* responsive*/
+@media (max-width: 600px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+    }
+}
+
+/*page admin*/
+
+/* spacing */
+.mb-10 {
+    margin-bottom: 10px;
+}
+
+.mt-12 {
+    margin-top: 12px;
+}
+
+/* text */
+.text-center {
+    text-align: center;
+}
+
+
+/* flex tambahan */
+.flex-end {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+/* khusus header card */
+.card-header {
+    margin-bottom: 10px;
+}
+
+/* hint spacing */
+.hint-spacing {
+    margin-bottom: 10px;
+}
+
+.card-title-sm {
+    margin-bottom: 4px;
+}
+
+/*page lending detail*/
+
+/* spacing tambahan */
+.mb-12 {
+    margin-bottom: 12px;
+}
+
+.mb-8 {
+    margin-bottom: 8px;
+}
+
+/* card title no margin */
+.card-title-no-margin {
+    margin-bottom: 0;
+}
+
+/* status */
+.text-danger {
+    color: red;
+}
+
+/*page users*/
+
+/* spacing kecil */
+.mb-8 {
+    margin-bottom: 8px;
+}
+
+.mb-2 {
+    margin-bottom: 2px;
+}
+
+/* card spacing tambahan */
+.card-spaced {
+    margin-bottom: 20px;
+}
+
+/* dashboard*/
+
+/* title dashboard */
+.title-lg {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+/* table khusus dashboard */
+.table-auto {
+    width: auto;
+    min-width: 400px;
+}
+
+/* error page (yang forbidden) */
+
+.full-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.box {
+    text-align: center;
+    border: 1px solid #000;
+    padding: 40px;
+}
+
+.link-btn {
+    color: #000;
+    font-family: monospace;
+    border: 1px solid #000;
+    padding: 4px 12px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 14px;
+}
+
+.link-btn:hover {
+    background: #eee;
+}
+
+/* sidebar header */
+
+.sidebar-header {
+    padding: 10px 14px;
+    font-weight: bold;
+    border-bottom: 1px solid #000;
+    margin-bottom: 6px;
+}
+
+/* space dll */
+
+.ml-16 {
+    margin-left: 16px;
+}
+
+.ml-8 {
+    margin-left: 8px;
+}
+
+.table-auto-sm {
+    width: auto;
+    min-width: 360px;
+}
+
+/* lending page yang staff punya*/
+
+/* spacing */
+.mb-8 { margin-bottom: 8px; }
+.mb-10 { margin-bottom: 10px; }
+.mt-4 { margin-top: 4px; }
+.mt-14 { margin-top: 14px; }
+
+/* width */
+.w-240 {
+    width: 240px;
+}
+
+.w-220 {
+    width: 220px;
+}
+
+/* modal size */
+.modal-lg {
+    max-width: 520px;
+    width: 95%;
+}
+
+/* item row */
+.item-row {
+    margin-bottom: 8px;
+}
+
+/* flex grow */
+.flex-1 { flex: 1; }
+.flex-2 { flex: 2; }
+
+/* small label */
+.label-sm {
+    font-size: 12px;
+}
+
+/* error hidden */
+.hidden {
+    display: none;
+}
+
+.align-end {
+    align-self: flex-end;
+}
+
+/*form/profile*/
+
+.text-danger {
+    color: red;
+}
+
+.card-sm {
+    max-width: 480px;
+}
+
+.mb-12 {
+    margin-bottom: 12px;
+}
+
+.mt-12 {
+    margin-top: 12px;
+}
+
+.mb-4 {
+    margin-bottom: 4px;
+}
